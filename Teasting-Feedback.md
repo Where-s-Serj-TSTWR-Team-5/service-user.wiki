@@ -1,5 +1,7 @@
- We conducted usability testing with students outside the ICT program to understand how intuitive the app was.
 
+
+
+##### We tested our app with students from other programs to see if the app is easy to understand and use.
 ### Test Participants
 
 - Clean and friendly UI
