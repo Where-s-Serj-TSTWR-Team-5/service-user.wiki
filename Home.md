@@ -7,7 +7,7 @@
 - User testing
 - Meeting notes
 
-## The goal is to create a digital system that connects students to the real Food Forest by:
+## The goal is to create a digital system that connects students to the Food Forest by:
 
 - Letting users manage their own plants
 - Tracking plant health using a robot
