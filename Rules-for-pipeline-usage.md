@@ -6,6 +6,6 @@ From master, we branch of to develop, as develop should always be up-to date wit
 
 From develop we can branch of to new branches for developing a new feature. Before merging a new feature branch, it is required that at least 2 team members review the pull request. 
 
-In case master is not working, you can branch of to hotfix to fix the issue and the merge back to master.
+In case master is not working, you can branch of to hotfix to fix the issue and then merge back to master.
 
 A release branch is created on a big release with the date of the release. In case something happens to master in the future, we can always go back to the last working release.
