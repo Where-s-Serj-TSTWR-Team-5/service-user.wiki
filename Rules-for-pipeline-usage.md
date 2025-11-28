@@ -1,4 +1,5 @@
 <img width="560" height="392" alt="image" src="https://github.com/user-attachments/assets/138049b5-4186-4e4e-9fb2-6e7ec15339d8" />
+
 **Master** branch should always be ready for release, thus it is prohibited to push to it.
 
 From **master**, we branch of to **develop**, as **develop **should always be up-to date with **master **and is it's copy.
