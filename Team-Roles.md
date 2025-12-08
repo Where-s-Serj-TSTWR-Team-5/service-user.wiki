@@ -3,48 +3,68 @@
  ## Team Roles – Sprint 1:
 
 ###  Product Owner  
-Miguel Brugge:    Manages backlog, priorities, and requirements
+Miguel Brugge
+  
+                  Manages backlog, priorities, and requirements
 
 ### Scrum Master
-Kaloyan Dimitrov:   Ensures Scrum methodology is followed 
+Kaloyan Dimitrov
+
+                    Ensures Scrum methodology is followed 
    
                     Removes blockers
 
 ### Note Taker
-Shaiza Khatoon:  Records meeting notes
+Shaiza Khatoon
+               
+                 Records meeting notes
 
                  Maintains wiki documentation
 
 ### Developers:
-Marcell Nemes:   Connect UI to robot
+Marcell Nemes
+      
+                  Connect UI to robot
 
-Ruben Becks:      builds microservices
+Ruben Becks
 
-Joni Paganus:     manage APi gateway
+                 builds microservices
+
+Joni Paganus 
+        
+                 manage APi gateway
 
    ##  Team Roles – Sprint 2
 ###  In Sprint 2, we changed two roles. Other roles stayed the same.
 
-### Product Owner
-
+###  Product Owner  
 Kaloyan Dimitrov
-- Manages backlog
-- priorities, and requirements
+
+                    Manages backlog, priorities, and requirements
 
 ### Scrum Master
-
 Miguel Brugge
-– Makes sure the team follows Scrum
-– Removes blockers
+
+                    Ensures Scrum methodology is followed 
+   
+                    Removes blockers
 
 ### Note Taker
-
 Shaiza Khatoon
-– Writes meeting notes
-– Updates and maintains the wiki
+
+                   Records meeting notes
+
+                   Maintains wiki documentation
 
 ### Developers
+Marcell Nemes
 
-Marcell Nemes – Connects the UI to the robot
-Ruben Becks – Builds microservices
-Joni Paganus – Manages the API gateway
+                   Connects the UI to the robot
+
+Ruben Becks 
+
+                    Builds microservices
+
+Joni Paganus 
+      
+                    Manages the API gateway
