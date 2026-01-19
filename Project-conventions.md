@@ -1,7 +1,6 @@
 # Front-end
 ## Linter
-The linter is a tool in the front-end SvelteKit project that checks your code for mistakes and ensures it follows the team’s style rules. It’s set up in eslint.config.js and runs with the commands npm run lint (just check) or npm run lint:fix (automatically fix simple issues).
-It helps catch common problems, like unused variables, leftover debugger statements, or inconsistent quotes, and also gives gentle warnings for things like TODO comments. For .svelte files, it checks Svelte-specific things to make sure the app behaves correctly.
+The linter is a tool in the front-end SvelteKit project that checks your code for mistakes and ensures it follows the team’s style rules.
 
 The linter for this project is set up in the front-end SvelteKit project using the file `eslint.config.js`. It uses the official Svelte ESLint configuration as a base and adds some project-specific rules.
 
