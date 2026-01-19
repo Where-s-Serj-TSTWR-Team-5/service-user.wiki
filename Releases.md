@@ -24,13 +24,13 @@ N/A
 | As a developer, I want to brainstorm the design as low-mid fidelity wireframes, so I can quickly visualize ideas, and communicate the design to the team before creating the prototype. | https://github.com/Where-s-Serj-TSTWR-Team-5/frontend/issues/5 | Initialize | Design | V1.1 |
 
 ***
+# V1.2
 ## Back-end
 <img width="1177" height="392" alt="image" src="https://github.com/user-attachments/assets/6f7a2c6b-1a3f-4ba2-aa2c-5608935f6a50" />
 
 ## Front-end
 <img width="1199" height="314" alt="image" src="https://github.com/user-attachments/assets/03742725-2267-4b0f-be98-e34875b9af27" />
 
-# V1.2
 | Title | URL | Epic | Issue Type | Release |
 |------|-----|------|------------|---------|
 | As a developer, I want to update the retrospective notes in the Wiki so that the team can track what went well and what needs improvement. | https://github.com/Where-s-Serj-TSTWR-Team-5/backend/issues/96 | Initialize | Documentation | V1.2 |
@@ -46,13 +46,13 @@ N/A
 | As a developer, I want to update the demo notes in the Wiki and update the team role also on the Wiki page. | https://github.com/Where-s-Serj-TSTWR-Team-5/backend/issues/162 | Initialize | Documentation | V1.2 |
 | As a user, I want the system to award me points for completing defined activities so I am incentivized to engage with the platform. | https://github.com/Where-s-Serj-TSTWR-Team-5/backend/issues/40 | Reward | Feature | V1.2 |
 
+# V1.3
 ## Back-end
 <img width="1163" height="369" alt="image" src="https://github.com/user-attachments/assets/e442cb5d-898e-4e74-aeb2-0e37a53b9f1b" />
 
 ## Front-end
 <img width="1198" height="473" alt="image" src="https://github.com/user-attachments/assets/b6d97a69-b1ac-4c59-84f3-5d661969a0ba" />
 
-# V1.3
 | Title | URL | Epic | Issue Type | Release |
 |------|-----|------|------------|---------|
 | As a Green Office member, I want to be able to delete events, so I am able to cancel them. | https://github.com/Where-s-Serj-TSTWR-Team-5/backend/issues/72 | Event | Feature | V1.3 |
