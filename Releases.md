@@ -1,3 +1,6 @@
+# Explanation
+At the end of each sprint, we release the project based on the main branch through GitHub Releases so everyone can see and use the latest stable version. Each release shows what features and fixes are included, makes it easy for the team to share the code, and keeps a record of progress. This way, we can also go back to an earlier version if something goes wrong.
+
 # V1.1
 ## Back-end
 <img width="1214" height="319" alt="image" src="https://github.com/user-attachments/assets/69dd72d4-00d6-4e75-98ec-9ac052d7951b" />
