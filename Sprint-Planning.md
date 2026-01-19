@@ -1,4 +1,4 @@
-# Ritual explanation
+# Explanation
 During Sprint Planning, the team sets a Sprint Goal based on the product vision and feedback from the last demo. Then, the Product Owner selects items from the Product Backlog that should be completed in this sprint, forming the Sprint Backlog. After that, the developers review the backlog and choose the tasks they will work on during the sprint, making sure the goal is achievable and the work is evenly distributed.
 
 # Sprint 1
