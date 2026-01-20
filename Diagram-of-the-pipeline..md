@@ -1,0 +1,1 @@
+<img width="873" height="614" alt="Diagram_pipeline" src="https://github.com/user-attachments/assets/efde3385-1f41-43f9-bbe9-c8e8869291c1" />
