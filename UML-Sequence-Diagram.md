@@ -1,0 +1,2 @@
+<img width="1024" height="636" alt="image" src="https://github.com/user-attachments/assets/323f921e-01ca-4614-8621-ff3b3c8e0606" />
+The pipeline performs a matrix build where each service is processed independently. For each service, the repository is checked out, the Node.js runtime is configured, dependencies are installed, and static code analysis is performed using ESLint, followed by automated testing. Based on the pipeline outcome, a webhook notification is sent to Teams.
