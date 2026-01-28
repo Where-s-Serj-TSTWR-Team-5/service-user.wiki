@@ -23,6 +23,7 @@ When running tests with coverage enabled, the tool reports metrics for each file
 - Empty means full coverage for that file.
 
 # Backend
+It uses V8’s coverage feature, which is the same engine that Node.js and Chrome use to execute JS
 <img width="985" height="858" alt="image" src="https://github.com/user-attachments/assets/fa24d21e-9a56-4d03-acad-d9de302a3c1c" />
 
 # Front-end
